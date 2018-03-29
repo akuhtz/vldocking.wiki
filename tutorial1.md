@@ -133,14 +133,12 @@ public class MyFirstFrame extends JFrame {
 
 Launching this application should give us something like that :
  
-![frame1.jpg](frame1.jpg) 
+![My First Frame, without docking](frame1.jpg) 
  
-  
- _My First Frame, without docking)_
 
 This is the kind of frame layout a standard Swing application would have (although a little bit better, using JSplitPanes or JInternalFrames).
 
 ----
 
-Next : [tutorial1page2 And now... docking !]
+Next : [And now... docking !](tutorial1page2)
 
