@@ -1,7 +1,7 @@
 Welcome to the vldocking wiki!
 
 
-1.  [Getting started](tutorial1)
+1.  [Getting started](tutorial1) and [Getting started part 2](Getting-started-part-2)
 2.  [Customizing layout](tutorial2)
 3.  [Events](tutorial3)
 4.  [Workspaces](tutorial4)

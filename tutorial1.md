@@ -140,5 +140,5 @@ This is the kind of frame layout a standard Swing application would have (althou
 
 ----
 
-Next : [And now... docking !](tutorial1page2)
+Next : [And now... docking !](Getting-started-part-2)
 
