@@ -51,7 +51,7 @@ define or update workspace files with a GUI editor.
 The user guide is currently limited to the start page of the application, but should be enough to help you define a set of 
 workspaces in a matter of minutes.
 
-Once your workspace is defined and saved as XML, go to the <a href="#loading">Loading a workspace</a> section of this page to 
+Once your workspace is defined and saved as XML, go to the [Loading a workspace from an XML stream](#loading-a-workspace-from-an-xml-stream) section of this page to 
 learn how to integrate it into your application.
 
 
@@ -93,30 +93,30 @@ Let's have a look at the resulting file (indented for readability) :
 
 
 ```xml
-&lt;?xml version="1.0" ?&gt;
-&lt;DockingDesktop version="1.0"&gt;
-  &lt;DockingPanel&gt;
-    &lt;Split orientation="1"&gt;
-      &lt;Split orientation="0"&gt;
-        &lt;Dockable&gt;
-          &lt;Key dockName="table"/&gt;
-        &lt;/Dockable&gt;
-        &lt;Dockable&gt;
-          &lt;Key dockName="grid of buttons"/&gt;
-        &lt;/Dockable&gt;
-      &lt;/Split&gt;
-      &lt;Dockable&gt;
-        &lt;Key dockName="textEditor"/&gt;
-      &lt;/Dockable&gt;
-    &lt;/Split&gt;
-  &lt;/DockingPanel&gt;
-  &lt;Border zone="1"&gt;
-    &lt;Dockable&gt;
-      &lt;Key dockName="tree"/&gt;
-      &lt;RelativePosition x="0.0" y="0.0" w="0.2" h="1.0" /&gt;
-    &lt;/Dockable&gt;
-  &lt;/Border&gt;
-&lt;/DockingDesktop&gt;
+<?xml version="1.0" ?>
+<DockingDesktop version="1.0">
+  <DockingPanel>
+    <Split orientation="1">
+      <Split orientation="0">
+        <Dockable>
+          <Key dockName="table"/>
+        </Dockable>
+        <Dockable>
+          <Key dockName="grid of buttons"/>
+        </Dockable>
+      </Split>
+      <Dockable>
+        <Key dockName="textEditor"/>
+      </Dockable>
+    </Split>
+  </DockingPanel>
+  <Border zone="1">
+    <Dockable>
+      <Key dockName="tree"/>
+      <RelativePosition x="0.0" y="0.0" w="0.2" h="1.0" />
+    </Dockable>
+  </Border>
+</DockingDesktop>
 ```
 
 
@@ -134,7 +134,8 @@ use this feature to populate an empty desktop : you have to `registerDockable(Do
 all your dockables before calling `readXML(InputStream in)`.
 
 
-Loading from an XML File to populate an empty DockingDesktop :
+Loading from an XML File to populate an empty DockingDesktop:
+
 ```java
   import java.io.*;
 
@@ -143,16 +144,17 @@ Loading from an XML File to populate an empty DockingDesktop :
 
   // here we go !
   try {
-    *// first : declare the dockables to the desktop (they will be in the "closed" dockable state).
+    // first : declare the dockables to the desktop (they will be in the "closed" dockable state).
     desk.registerDockable(editorPanel);
     desk.registerDockable(tablePanel);
     desk.registerDockable(buttonGrid);
     desk.registerDockable(treePanel);
-    *  
+       
     BufferedInputStream in = new BufferedInputStream(new FileInputStream(loadFile)));
-    *// then, load the workspace 
+    
+    // then, load the workspace 
     desk.readXML(in);
-    *
+
     in.close(); // stream isn't closed
   } catch (IOException ioe){
     // process exception here
