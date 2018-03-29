@@ -1,6 +1,4 @@
-# Getting started part 2
-
-#Lesson 1 - Page 2 : My First Application
+# Lesson 1 - Page 2 : My First Application
 ## And now... Docking !
 
 Here is the receipe to transform our application into a docking-enabled application :
@@ -178,44 +176,32 @@ this position or  construct a new position (look at the RelativeDockingPosition 
 And here are some images showing the effects of those methods :
 
 
-| Split |  |
-| ------|----|
-| `desk.addDockable(editorPanel);` | ![frame3.jpg](frame3.jpg)  |
-| `desk.split(editorPanel, treePanel, DockingConstants.SPLIT_LEFT);` | |
-| `desk.split(editorPanel, buttonGrid, DockingConstants.SPLIT_RIGHT);` | |
-| `desk.split(buttonGrid, tablePanel, DockingConstants.SPLIT_BOTTOM);` | |
-
-<table>
-  <tr>
-    <th>Split</th>
-    <td rowspan="2">
-     <pre>
+### Split
+ 
+```java
 desk.addDockable(editorPanel);
 desk.split(editorPanel, treePanel, DockingConstants.SPLIT_LEFT);
 desk.split(editorPanel, buttonGrid, DockingConstants.SPLIT_RIGHT);
 desk.split(buttonGrid, tablePanel, DockingConstants.SPLIT_BOTTOM);
-    </pre>
-    </td>
-  </tr>
-  <tr><td>![frame3.jpg](frame3.jpg)</td></tr>
-  <tr>
-    <th>Split and Tab</th>
-    <td rowspan="2">
-     <pre>
+```
+![frame3](frame3.jpg)
+
+### Split and Tab
+
+```java
 desk.addDockable(editorPanel);
 desk.split(editorPanel, treePanel, 
     DockingConstants.SPLIT_LEFT);
 desk.split(editorPanel, buttonGrid, 
     DockingConstants.SPLIT_RIGHT);
 desk.createTab(treePanel, tablePanel, 1);
-     </pre>
-    </td>
-	</tr>
-  <tr><td>![frame4](frame4.jpg)</td></tr>
-  <tr>
-    <th>Split and Auto-Hide</th>
-    <td rowspan="2">
-     <pre>
+```
+
+![frame4](frame4.jpg)
+
+### Split and Auto-Hide
+
+```java
 desk.addDockable(editorPanel);
 // the tree panel is auto-hidden 
 // and will be restored (docked) 
@@ -226,11 +212,9 @@ desk.split(editorPanel, buttonGrid,
     DockingConstants.SPLIT_RIGHT);
 desk.split(editorPanel, tablePanel, 
     DockingConstants.SPLIT_LEFT);
-     </pre>
-    </td>
-  </tr>
-  <tr><td>![frame5.jpg](frame5.jpg)</td></tr>
-</table>
+```
+
+![frame5](frame5.jpg)
 
 ## The Dockable Containers
 
