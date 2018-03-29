@@ -1,6 +1,6 @@
-#summary Vldocking workspaces
+# Vldocking workspaces
 
-# Lesson 4 : VLDocking Workspaces = 
+# Lesson 4 : VLDocking Workspaces 
 
 This is the 4th part of the VLDocking Framework tutorial for Java Swing applications.
 
@@ -28,12 +28,9 @@ hierarchy of the DockingDesktop, size is taken from SplitContainers divider posi
 
 This is an example of two workpaces of the same application :
 
- [Workspace 1](workspace1.jpg)
+![Workspace 1](workspace1.jpg)
 
-
-  [Workspace 2](workspace2.jpg)
- 
-
+![Workspace 2](workspace2.jpg)
 
 
 *Note :* as of version 2.0 of VLDocking, a new set of components has been 
