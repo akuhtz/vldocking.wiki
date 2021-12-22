@@ -178,4 +178,4 @@ the slow repaint is more visible there).
 
 ----
 
-Next : [Lesson 8 - Customizing the UI](tutorial8.md)
+Next : [Lesson 8 - Customizing the UI](tutorial8)

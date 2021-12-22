@@ -323,4 +323,4 @@ You can choose select between the following provided styles (more to come) with 
 
 ----
 
-Next : [Lesson 9 - Toolbars](tutorial9.md)
+Next : [Lesson 9 - Toolbars](tutorial9)

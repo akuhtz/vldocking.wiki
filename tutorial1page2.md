@@ -241,4 +241,4 @@ many Dockables on tabs, with always one Dockable selected and visible, on top of
 
 ----
 
-Next : [Lesson 2 - Customizing the desktop layout, display and docking behaviour](tutorial2.md)
+Next : [Lesson 2 - Customizing the desktop layout, display and docking behaviour](tutorial2)

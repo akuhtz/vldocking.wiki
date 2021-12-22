@@ -333,4 +333,4 @@ The DockDropReceiver must process the drop, usually by invoking `split` or
   
 ----
 
-Next : [Lesson 4 - VLDocking Workspaces](tutorial4.md)
+Next : [Lesson 4 - VLDocking Workspaces](tutorial4)

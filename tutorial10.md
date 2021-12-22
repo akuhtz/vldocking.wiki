@@ -66,4 +66,4 @@ and load directly your layout from a workspace XML stream.
 
 ----
 
-Next : [Lesson 11 - Multi-desktop applications](tutorial11.md)
+Next : [Lesson 11 - Multi-desktop applications](tutorial11)

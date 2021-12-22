@@ -88,4 +88,4 @@ Look at the following screenshot to have an idea of what it looks like :
  
 ----
 
-Next : [Lesson 7 - Heavyweight components](tutorial7.md)
+Next : [Lesson 7 - Heavyweight components](tutorial7)

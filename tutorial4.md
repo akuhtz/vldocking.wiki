@@ -357,4 +357,4 @@ with the desktop and used on workspace reloading (this information is more detai
 
 ----
 
-Next : [Lesson 5 - Extending VLDocking](tutorial5.md)
+Next : [Lesson 5 - Extending VLDocking](tutorial5)

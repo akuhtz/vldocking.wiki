@@ -366,4 +366,4 @@ as they may affect the behaviour (or memory usage) of your application.
 
 ----
 
-Next : [Lesson 3 - Listening to dockable changes](tutorial3.md)
+Next : [Lesson 3 - Listening to dockable changes](tutorial3)

@@ -375,4 +375,4 @@ Easy, isn't it ?
 
 ----
 
-Next : [Lesson 10 - Compound dockables](tutorial10.md)
+Next : [Lesson 10 - Compound dockables](tutorial10)

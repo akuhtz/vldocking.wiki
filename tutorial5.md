@@ -184,4 +184,4 @@ enable sub-docking.
  
 ----
 
-Next : [Lesson 6 - Tips & Tricks](tutorial6.md)
+Next : [Lesson 6 - Tips & Tricks](tutorial6)

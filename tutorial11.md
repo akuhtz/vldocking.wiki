@@ -62,4 +62,4 @@ In the case of an application with two or more contexts (i.e. independant deskto
 
 ----
 
-Next : [Lesson 12 - Anchored dockables](tutorial12.md)
+Next : [Lesson 12 - Anchored dockables](tutorial12)
