@@ -353,7 +353,7 @@ The only thing to remember is that readXML() and writeXML() are now redirected t
 shared DockingContext (so a *single load/save operation is required for a set of desktops* sharing the 
 same context). And that when using multiple desktops, you'd better create the desktop with the 
 `DockingDesktop(String name)` constructor : this naming information is saved 
-with the desktop and used on workspace reloading (this information is more detailed in [lesson 11](tutorial11.md)).
+with the desktop and used on workspace reloading (this information is more detailed in [lesson 11](tutorial11)).
 
 ----
 
